@@ -1,0 +1,168 @@
+# keymap-drawer label config for Miryoku. Used by keymap-drawer/draw.sh.
+# zmk_keycode_map replaces keymap-drawer's default map, so it is a full copy
+# of the keymap-drawer 0.23.0 defaults plus Miryoku-friendly names.
+parse_config:
+  zmk_keycode_map:
+    AMPERSAND: '&'
+    AMPS: '&'
+    APOS: ''''
+    APOSTROPHE: ''''
+    ASTERISK: '*'
+    ASTRK: '*'
+    AT: '@'
+    AT_SIGN: '@'
+    BACKSLASH: \
+    BSLH: \
+    BSPC: Bksp
+    CARET: ^
+    COLON: ':'
+    COMMA: ','
+    C_MUTE: Mute
+    C_NEXT: Next
+    C_PP: Play
+    C_PREV: Prev
+    C_STOP: Stop
+    C_VOL_DN: Vol−
+    C_VOL_UP: Vol+
+    DEL: Del
+    DLLR: $
+    DOLLAR: $
+    DOT: .
+    DOUBLE_QUOTES: '"'
+    DOWN: ↓
+    DQT: '"'
+    END: End
+    EQUAL: '='
+    ESC: Esc
+    EXCL: '!'
+    EXCLAMATION: '!'
+    FSLH: /
+    GRAVE: '`'
+    GREATER_THAN: '>'
+    GT: '>'
+    HASH: '#'
+    HOME: Home
+    INS: Ins
+    K_APP: Menu
+    LALT: Alt
+    LBKT: '['
+    LBRC: '{'
+    LCTRL: Ctrl
+    LEFT: ←
+    LEFT_BRACE: '{'
+    LEFT_BRACKET: '['
+    LEFT_PARENTHESIS: (
+    LESS_THAN: <
+    LGUI: Gui
+    LPAR: (
+    LSHFT: Shift
+    LT: <
+    MINUS: '-'
+    NON_US_BACKSLASH: \
+    NON_US_BSLH: '|'
+    NON_US_HASH: '#'
+    NUHS: '#'
+    PAUSE_BREAK: Pause
+    PERCENT: '%'
+    PERIOD: .
+    PG_DN: PgDn
+    PG_UP: PgUp
+    PIPE: '|'
+    PIPE2: '|'
+    PLUS: +
+    POUND: '#'
+    PRCNT: '%'
+    PSCRN: PrtSc
+    QMARK: '?'
+    QUESTION: '?'
+    RALT: AltGr
+    RBKT: ']'
+    RBRC: '}'
+    RET: Enter
+    RIGHT: →
+    RIGHT_BRACE: '}'
+    RIGHT_BRACKET: ']'
+    RIGHT_PARENTHESIS: )
+    RPAR: )
+    SEMI: ;
+    SEMICOLON: ;
+    SINGLE_QUOTE: ''''
+    SLASH: /
+    SLCK: ScrLk
+    SPACE: Space
+    SQT: ''''
+    STAR: '*'
+    TAB: Tab
+    TILDE: '~'
+    TILDE2: '~'
+    UNDER: _
+    UNDERSCORE: _
+    UP: ↑
+  raw_binding_map:
+    '&bootloader': Boot
+    '&caps_word': Caps Word
+    '&ext_power EP_TOG': Ext Pwr
+    '&kp K_AGAIN': Redo
+    '&kp K_UNDO': Undo
+    '&kp LC(INS)': Copy
+    '&kp LS(DEL)': Cut
+    '&kp LS(INS)': Paste
+    '&mkp MB1': LClick
+    '&mkp MB2': RClick
+    '&mkp MB3': MClick
+    '&mmv MOVE_DOWN': Ms ↓
+    '&mmv MOVE_LEFT': Ms ←
+    '&mmv MOVE_RIGHT': Ms →
+    '&mmv MOVE_UP': Ms ↑
+    '&msc SCRL_DOWN': Wh ↓
+    '&msc SCRL_LEFT': Wh ←
+    '&msc SCRL_RIGHT': Wh →
+    '&msc SCRL_UP': Wh ↑
+    '&out OUT_TOG':
+      s: USB
+      t: Out Tog
+    '&u_bt_sel_0':
+      s: clear
+      t: BT 0
+    '&u_bt_sel_1':
+      s: clear
+      t: BT 1
+    '&u_bt_sel_2':
+      s: clear
+      t: BT 2
+    '&u_bt_sel_3':
+      s: clear
+      t: BT 3
+    '&u_bt_sel_4':
+      s: clear
+      t: BT 4
+    '&u_to_U_BASE':
+      h: 2× switch
+      t: Base
+    '&u_to_U_BUTTON':
+      h: 2× switch
+      t: Button
+    '&u_to_U_EXTRA':
+      h: 2× switch
+      t: Extra
+    '&u_to_U_FUN':
+      h: 2× switch
+      t: Fun
+    '&u_to_U_MEDIA':
+      h: 2× switch
+      t: Media
+    '&u_to_U_MOUSE':
+      h: 2× switch
+      t: Mouse
+    '&u_to_U_NAV':
+      h: 2× switch
+      t: Nav
+    '&u_to_U_NUM':
+      h: 2× switch
+      t: Num
+    '&u_to_U_SYM':
+      h: 2× switch
+      t: Sym
+    '&u_to_U_TAP':
+      h: 2× switch
+      t: Tap
