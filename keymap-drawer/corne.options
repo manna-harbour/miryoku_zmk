@@ -1,0 +1,3 @@
+# Build options of the flashed corne firmware (see draw.sh).
+alphas_QWERTY
+nav_vi

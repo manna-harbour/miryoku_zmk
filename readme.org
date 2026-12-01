@@ -515,6 +515,8 @@ Requires [[https://docs.astral.sh/uv/][uv]].  Draws all layers of ~config/<keybo
 
 : keymap-drawer/draw.sh corne
 
+To match a firmware build, pass its non-default options as they appear in the artifact name, e.g. ~keymap-drawer/draw.sh corne alphas_QWERTY nav_vi~.  With no options, the script reads them from ~keymap-drawer/<keyboard>.options~ if present (one per line).
+
 Key labels are set in [[keymap-drawer/config.yaml]].
 
 
